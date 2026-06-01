@@ -20,6 +20,13 @@ export const routes: Routes = [
       import('./routes/todos/todos.component.ts').then((m) => m.TodosComponent),
   },
   {
+    path: 'resource-name',
+    loadComponent: () =>
+      import('./routes/resource-name/resource-name.component.ts').then(
+        (m) => m.ResourceNameComponent
+      ),
+  },
+  {
     path: 'special',
     loadComponent: () =>
       import('./routes/special/special.component.ts').then(

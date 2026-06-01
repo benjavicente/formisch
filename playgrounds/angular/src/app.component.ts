@@ -70,6 +70,7 @@ export class AppComponent {
     { path: '/login', label: 'Login' },
     { path: '/payment', label: 'Payment' },
     { path: '/todos', label: 'Todos' },
+    { path: '/resource-name', label: 'Resource' },
     { path: '/special', label: 'Special' },
     { path: '/nested', label: 'Nested' },
   ];

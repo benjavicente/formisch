@@ -19,7 +19,16 @@ export default function App() {
       <Router
         root={(props) => (
           <Suspense>
-            <Tabs items={['Login', 'Payment', 'Todos', 'Special', 'Nested']} />
+            <Tabs
+              items={[
+                'Login',
+                'Payment',
+                'Todos',
+                'Resource Name',
+                'Special',
+                'Nested',
+              ]}
+            />
             <main>{props.children}</main>
           </Suspense>
         )}
